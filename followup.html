@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Follow Up - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:80px;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+/* CONTAINER */
+.container{
+  padding:15px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  margin-bottom:15px;
+}
+
+/* TITLE */
+.title{
+  font-size:14px;
+  font-weight:bold;
+  margin-bottom:10px;
+  color:#333;
+}
+
+/* INPUT */
+.input-group{
+  margin-bottom:12px;
+}
+
+label{
+  font-size:12px;
+  color:gray;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, textarea, select{
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  font-size:13px;
+  outline:none;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:active{
+  transform:scale(0.98);
+}
+
+/* FOLLOW UP LIST */
+.follow-list{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.follow-item{
+  padding:12px;
+  border-radius:14px;
+  background:linear-gradient(135deg,#e0f7ff,#ffffff);
+  border:1px solid #e6e6e6;
+}
+
+.follow-item h4{
+  font-size:13px;
+  color:#0072ff;
+}
+
+.follow-item p{
+  font-size:11px;
+  color:gray;
+  margin-top:3px;
+}
+
+/* STATUS BADGE */
+.badge{
+  display:inline-block;
+  padding:4px 8px;
+  border-radius:10px;
+  font-size:10px;
+  margin-top:5px;
+}
+
+.pending{
+  background:#ffeaa7;
+  color:#6c5ce7;
+}
+
+.done{
+  background:#55efc4;
+  color:#00695c;
+}
+
+/* INFO */
+.info{
+  margin:15px;
+  padding:12px;
+  background:linear-gradient(135deg,#d4fc79,#96e6a1);
+  border-radius:15px;
+  font-size:12px;
+  color:#222;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>📅 Patient Follow-up</h2>
+  <div>←</div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+  ⚡ Patients चा follow-up track करा आणि next visit schedule करा.
+</div>
+
+<div class="container">
+
+  <!-- ADD FOLLOW UP -->
+  <div class="card">
+    <div class="title">➕ Add Follow-up</div>
+
+    <div class="input-group">
+      <label>Patient Name</label>
+      <input type="text" placeholder="Enter patient name">
+    </div>
+
+    <div class="input-group">
+      <label>Next Visit Date</label>
+      <input type="date">
+    </div>
+
+    <div class="input-group">
+      <label>Reason</label>
+      <textarea placeholder="Follow-up reason..."></textarea>
+    </div>
+
+    <button>Save Follow-up</button>
+  </div>
+
+  <!-- FOLLOW LIST -->
+  <div class="card">
+    <div class="title">📋 Follow-up List</div>
+
+    <div class="follow-list">
+
+      <div class="follow-item">
+        <h4>Ravi Patil</h4>
+        <p>Next Visit: 05 July 2026</p>
+        <span class="badge pending">Pending</span>
+      </div>
+
+      <div class="follow-item">
+        <h4>Neha Sharma</h4>
+        <p>Next Visit: 03 July 2026</p>
+        <span class="badge done">Completed</span>
+      </div>
+
+      <div class="follow-item">
+        <h4>Amit Deshmukh</h4>
+        <p>Next Visit: 10 July 2026</p>
+        <span class="badge pending">Pending</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

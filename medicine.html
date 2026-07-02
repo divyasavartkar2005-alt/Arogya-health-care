@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medicine - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:80px;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+/* CONTAINER */
+.container{
+  padding:15px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  margin-bottom:15px;
+}
+
+/* TITLE */
+.title{
+  font-size:14px;
+  font-weight:bold;
+  margin-bottom:10px;
+  color:#333;
+}
+
+/* INPUT */
+.input-group{
+  margin-bottom:12px;
+}
+
+label{
+  font-size:12px;
+  color:gray;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  font-size:13px;
+  outline:none;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:active{
+  transform:scale(0.98);
+}
+
+/* MEDICINE LIST */
+.med-list{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.med-item{
+  padding:12px;
+  border-radius:14px;
+  background:linear-gradient(135deg,#e0f7ff,#ffffff);
+  border:1px solid #e6e6e6;
+}
+
+.med-item h4{
+  font-size:13px;
+  color:#0072ff;
+}
+
+.med-item p{
+  font-size:11px;
+  color:gray;
+  margin-top:3px;
+}
+
+/* INFO */
+.info{
+  margin:15px;
+  padding:12px;
+  background:linear-gradient(135deg,#fbc2eb,#a6c1ee);
+  border-radius:15px;
+  font-size:12px;
+  color:#222;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>💊 Medicine Management</h2>
+  <div>←</div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+  ⚡ Patient साठी medicines add करा, track करा आणि prescription manage करा.
+</div>
+
+<div class="container">
+
+  <!-- ADD MEDICINE -->
+  <div class="card">
+    <div class="title">➕ Add Medicine</div>
+
+    <div class="input-group">
+      <label>Medicine Name</label>
+      <input type="text" placeholder="Enter medicine name">
+    </div>
+
+    <div class="input-group">
+      <label>Type</label>
+      <select>
+        <option>Tablet</option>
+        <option>Syrup</option>
+        <option>Capsule</option>
+        <option>Injection</option>
+      </select>
+    </div>
+
+    <div class="grid">
+
+      <div class="input-group">
+        <label>Dosage</label>
+        <input type="text" placeholder="e.g. 1-0-1">
+      </div>
+
+      <div class="input-group">
+        <label>Days</label>
+        <input type="text" placeholder="5 days">
+      </div>
+
+    </div>
+
+    <div class="input-group">
+      <label>Notes</label>
+      <textarea placeholder="Special instructions..."></textarea>
+    </div>
+
+    <button>Add Medicine</button>
+  </div>
+
+  <!-- CURRENT MEDICINES -->
+  <div class="card">
+    <div class="title">📋 Current Medicines</div>
+
+    <div class="med-list">
+
+      <div class="med-item">
+        <h4>Paracetamol</h4>
+        <p>Tablet | 1-0-1 | 5 Days</p>
+      </div>
+
+      <div class="med-item">
+        <h4>Cough Syrup</h4>
+        <p>Syrup | 2 tsp | 7 Days</p>
+      </div>
+
+      <div class="med-item">
+        <h4>Vitamin C</h4>
+        <p>Tablet | 1-0-0 | 10 Days</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

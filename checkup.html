@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkup - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:80px;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+/* CONTAINER */
+.container{
+  padding:15px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  margin-bottom:15px;
+}
+
+/* INPUT */
+.input-group{
+  margin-bottom:12px;
+}
+
+label{
+  font-size:12px;
+  color:gray;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, textarea, select{
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  font-size:13px;
+  outline:none;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:active{
+  transform:scale(0.98);
+}
+
+/* INFO */
+.info{
+  margin:15px;
+  padding:12px;
+  background:linear-gradient(135deg,#d4fc79,#96e6a1);
+  border-radius:15px;
+  font-size:12px;
+  color:#222;
+}
+
+/* SECTION TITLE */
+.title{
+  font-size:14px;
+  font-weight:bold;
+  margin:10px 0;
+  color:#333;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>🩺 Patient Checkup</h2>
+  <div>←</div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+  ⚡ Patient चा health checkup करा आणि report generate करा.
+</div>
+
+<!-- CONTAINER -->
+<div class="container">
+
+  <!-- SELECT PATIENT -->
+  <div class="card">
+    <div class="title">👤 Select Patient</div>
+
+    <div class="input-group">
+      <label>Patient Name</label>
+      <input type="text" placeholder="Search patient name">
+    </div>
+
+    <div class="input-group">
+      <label>Patient ID</label>
+      <input type="text" placeholder="Enter ID">
+    </div>
+  </div>
+
+  <!-- VITAL SIGNS -->
+  <div class="card">
+    <div class="title">📊 Vital Signs</div>
+
+    <div class="grid">
+
+      <div class="input-group">
+        <label>Blood Pressure</label>
+        <input type="text" placeholder="120/80">
+      </div>
+
+      <div class="input-group">
+        <label>Pulse</label>
+        <input type="text" placeholder="72 bpm">
+      </div>
+
+      <div class="input-group">
+        <label>Temperature</label>
+        <input type="text" placeholder="98.6°F">
+      </div>
+
+      <div class="input-group">
+        <label>Weight</label>
+        <input type="text" placeholder="60 kg">
+      </div>
+
+    </div>
+  </div>
+
+  <!-- DIAGNOSIS -->
+  <div class="card">
+    <div class="title">🧾 Diagnosis</div>
+
+    <div class="input-group">
+      <label>Symptoms</label>
+      <textarea placeholder="Enter symptoms..."></textarea>
+    </div>
+
+    <div class="input-group">
+      <label>Disease / Condition</label>
+      <input type="text" placeholder="Diagnosis result">
+    </div>
+
+    <div class="input-group">
+      <label>Doctor Notes</label>
+      <textarea placeholder="Doctor remarks..."></textarea>
+    </div>
+  </div>
+
+  <!-- PRESCRIPTION -->
+  <div class="card">
+    <div class="title">💊 Prescription</div>
+
+    <div class="input-group">
+      <label>Medicine</label>
+      <input type="text" placeholder="Medicine name">
+    </div>
+
+    <div class="input-group">
+      <label>Dosage</label>
+      <input type="text" placeholder="e.g. 1-0-1">
+    </div>
+
+    <div class="input-group">
+      <label>Duration</label>
+      <input type="text" placeholder="5 days / 1 week">
+    </div>
+
+    <button>Save Checkup</button>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare System V3</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+}
+
+/* HERO SECTION */
+.hero{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:30px 20px;
+  border-radius:0 0 30px 30px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:13px;
+  opacity:0.9;
+}
+
+/* BUTTONS */
+.btn-group{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:10px 16px;
+  border:none;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn1{
+  background:white;
+  color:#0072ff;
+}
+
+.btn2{
+  background:rgba(255,255,255,0.2);
+  color:white;
+  border:1px solid white;
+}
+
+/* FEATURES */
+.section{
+  padding:20px;
+}
+
+.section h2{
+  font-size:16px;
+  margin-bottom:15px;
+  color:#333;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.08);
+  text-align:center;
+  transition:0.2s;
+}
+
+.card:active{
+  transform:scale(0.96);
+}
+
+.card span{
+  font-size:26px;
+  display:block;
+  margin-bottom:8px;
+}
+
+.card p{
+  font-size:13px;
+  font-weight:bold;
+  color:#222;
+}
+
+/* INFO BANNER */
+.banner{
+  margin:20px;
+  padding:15px;
+  background:linear-gradient(135deg,#ffecd2,#fcb69f);
+  border-radius:18px;
+  text-align:center;
+}
+
+.banner h3{
+  font-size:15px;
+}
+
+.banner p{
+  font-size:12px;
+  margin-top:5px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:15px;
+  font-size:12px;
+  color:gray;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🏥 HealthCare Management System</h1>
+  <p>Professional Digital Health Platform for Camps & Patients</p>
+
+  <div class="btn-group">
+    <button class="btn btn1">Get Started</button>
+    <button class="btn btn2">Learn More</button>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="section">
+  <h2>✨ Our Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <span>🏥</span>
+      <p>Medical Camps</p>
+    </div>
+
+    <div class="card">
+      <span>👤</span>
+      <p>Patient Records</p>
+    </div>
+
+    <div class="card">
+      <span>🩺</span>
+      <p>Health Checkup</p>
+    </div>
+
+    <div class="card">
+      <span>💊</span>
+      <p>Medicine Tracking</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- INFO -->
+<div class="banner">
+  <h3>⚡ Digital Health Revolution</h3>
+  <p>Manage camps, patients and reports in one smart system</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 HealthCare System | Designed for Modern Clinics
+</footer>
+
+</body>
+</html>

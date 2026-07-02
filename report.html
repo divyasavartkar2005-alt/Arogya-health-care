@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Report - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding:15px;
+}
+
+/* REPORT CARD */
+.report{
+  background:white;
+  padding:20px;
+  border-radius:18px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  padding-bottom:15px;
+  border-bottom:1px solid #eee;
+}
+
+.header h2{
+  color:#0072ff;
+  font-size:18px;
+}
+
+.header p{
+  font-size:11px;
+  color:gray;
+  margin-top:5px;
+}
+
+/* SECTION */
+.section{
+  margin-top:15px;
+}
+
+.title{
+  font-size:13px;
+  font-weight:bold;
+  color:#333;
+  margin-bottom:8px;
+}
+
+/* INFO ROW */
+.row{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  padding:6px 0;
+  border-bottom:1px dashed #eee;
+}
+
+.label{
+  color:gray;
+}
+
+.value{
+  font-weight:bold;
+  color:#222;
+}
+
+/* BOX */
+.box{
+  background:#f8fbff;
+  padding:10px;
+  border-radius:12px;
+  font-size:12px;
+  color:#333;
+  margin-top:8px;
+}
+
+/* STATUS */
+.badge{
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:12px;
+  font-size:11px;
+  margin-top:5px;
+}
+
+.good{
+  background:#55efc4;
+  color:#00695c;
+}
+
+.caution{
+  background:#ffeaa7;
+  color:#6c5ce7;
+}
+
+.bad{
+  background:#ff7675;
+  color:white;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  font-size:11px;
+  color:gray;
+  margin-top:20px;
+  border-top:1px solid #eee;
+  padding-top:10px;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:active{
+  transform:scale(0.98);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="report">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h2>🏥 Medical Report</h2>
+    <p>HealthCare Management System</p>
+  </div>
+
+  <!-- PATIENT INFO -->
+  <div class="section">
+    <div class="title">👤 Patient Details</div>
+
+    <div class="row">
+      <div class="label">Name</div>
+      <div class="value">Ravi Patil</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Age</div>
+      <div class="value">32</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Gender</div>
+      <div class="value">Male</div>
+    </div>
+  </div>
+
+  <!-- DIAGNOSIS -->
+  <div class="section">
+    <div class="title">🧾 Diagnosis</div>
+
+    <div class="box">
+      Fever with mild cold symptoms observed. No serious complications found.
+    </div>
+
+    <span class="badge caution">Mild Condition</span>
+  </div>
+
+  <!-- VITAL SIGNS -->
+  <div class="section">
+    <div class="title">📊 Vital Signs</div>
+
+    <div class="row">
+      <div class="label">Blood Pressure</div>
+      <div class="value">120/80</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Pulse</div>
+      <div class="value">72 bpm</div>
+    </div>
+
+    <div class="row">
+      <div class="label">Temperature</div>
+      <div class="value">98.6°F</div>
+    </div>
+  </div>
+
+  <!-- PRESCRIPTION -->
+  <div class="section">
+    <div class="title">💊 Prescription</div>
+
+    <div class="box">
+      • Paracetamol 500mg – 1-0-1 for 5 days<br>
+      • Vitamin C – 1-0-0 for 10 days<br>
+      • Rest & hydration recommended
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    This report is generated digitally by HealthCare System V4
+  </div>
+
+  <button>Download Report</button>
+
+</div>
+
+</body>
+</html>

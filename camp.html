@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Camp - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:80px;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+/* FORM CARD */
+.container{
+  padding:15px;
+}
+
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* INPUT */
+.input-group{
+  margin-bottom:12px;
+}
+
+label{
+  font-size:12px;
+  color:gray;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, textarea{
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  outline:none;
+  font-size:13px;
+}
+
+textarea{
+  resize:none;
+  height:80px;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+button:active{
+  transform:scale(0.98);
+}
+
+/* INFO BOX */
+.info{
+  margin:15px;
+  padding:12px;
+  background:linear-gradient(135deg,#d4fc79,#96e6a1);
+  border-radius:15px;
+  font-size:12px;
+  color:#222;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>🏥 Create Medical Camp</h2>
+  <div>←</div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+  ⚡ New camp create करून patients साठी medical service manage करा.
+</div>
+
+<!-- FORM -->
+<div class="container">
+  <div class="card">
+
+    <div class="input-group">
+      <label>Camp Name</label>
+      <input type="text" placeholder="Enter camp name">
+    </div>
+
+    <div class="input-group">
+      <label>Date</label>
+      <input type="date">
+    </div>
+
+    <div class="input-group">
+      <label>Location</label>
+      <input type="text" placeholder="Enter location">
+    </div>
+
+    <div class="input-group">
+      <label>Doctor Name</label>
+      <input type="text" placeholder="Enter doctor name">
+    </div>
+
+    <div class="input-group">
+      <label>Description</label>
+      <textarea placeholder="Camp details..."></textarea>
+    </div>
+
+    <button>Create Camp</button>
+
+  </div>
+</div>
+
+</body>
+</html>

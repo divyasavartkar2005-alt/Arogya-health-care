@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analysis - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:80px;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+/* CONTAINER */
+.container{
+  padding:15px;
+}
+
+/* STATS GRID */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  margin-top:10px;
+}
+
+.stat-card{
+  background:white;
+  padding:16px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  text-align:center;
+}
+
+.stat-card h3{
+  font-size:18px;
+  color:#0072ff;
+}
+
+.stat-card p{
+  font-size:11px;
+  color:gray;
+  margin-top:5px;
+}
+
+/* CHART PLACEHOLDER */
+.chart{
+  background:white;
+  margin:15px;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  text-align:center;
+}
+
+.chart h3{
+  font-size:14px;
+  margin-bottom:10px;
+  color:#333;
+}
+
+.bar{
+  height:12px;
+  background:#eee;
+  border-radius:10px;
+  overflow:hidden;
+  margin:8px 0;
+}
+
+.fill{
+  height:100%;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+/* REPORT LIST */
+.list{
+  margin:15px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.item{
+  background:white;
+  padding:12px;
+  border-radius:14px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.06);
+}
+
+.item h4{
+  font-size:13px;
+  color:#0072ff;
+}
+
+.item p{
+  font-size:11px;
+  color:gray;
+  margin-top:3px;
+}
+
+/* INFO */
+.info{
+  margin:15px;
+  padding:12px;
+  background:linear-gradient(135deg,#fbc2eb,#a6c1ee);
+  border-radius:15px;
+  font-size:12px;
+  color:#222;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>📊 Health Analysis</h2>
+  <div>←</div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+  ⚡ Hospital performance, patients data आणि reports analysis इथे दिसेल.
+</div>
+
+<div class="container">
+
+  <!-- STATS -->
+  <div class="stats">
+
+    <div class="stat-card">
+      <h3>120+</h3>
+      <p>Total Patients</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>8</h3>
+      <p>Active Camps</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>45</h3>
+      <p>Checkups</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>32</h3>
+      <p>Reports Generated</p>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- SIMPLE CHART -->
+<div class="chart">
+  <h3>📈 Weekly Activity</h3>
+
+  <div class="bar"><div class="fill" style="width:80%"></div></div>
+  <div class="bar"><div class="fill" style="width:60%"></div></div>
+  <div class="bar"><div class="fill" style="width:90%"></div></div>
+  <div class="bar"><div class="fill" style="width:50%"></div></div>
+
+</div>
+
+<!-- RECENT ACTIVITY -->
+<div class="list">
+
+  <div class="item">
+    <h4>New Patient Added</h4>
+    <p>Ravi Patil registered today</p>
+  </div>
+
+  <div class="item">
+    <h4>Camp Completed</h4>
+    <p>Health Camp at Navi Mumbai</p>
+  </div>
+
+  <div class="item">
+    <h4>Report Generated</h4>
+    <p>10 new medical reports created</p>
+  </div>
+
+</div>
+
+</body>
+</html>

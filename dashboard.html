@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare Dashboard </title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:70px;
+}
+
+/* TOP HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+.header .menu{
+  font-size:20px;
+}
+
+/* WELCOME CARD */
+.welcome{
+  margin:15px;
+  padding:18px;
+  background:white;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.welcome h3{
+  font-size:16px;
+  color:#222;
+}
+
+.welcome p{
+  font-size:12px;
+  color:gray;
+  margin-top:5px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  padding:15px;
+}
+
+/* CARD BASE */
+.card{
+  padding:18px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 6px 15px rgba(0,0,0,0.08);
+  transition:0.2s;
+  font-weight:bold;
+  color:#222;
+}
+
+.card:active{
+  transform:scale(0.96);
+}
+
+.card span{
+  font-size:28px;
+  display:block;
+  margin-bottom:8px;
+}
+
+/* PREMIUM GRADIENT CARDS */
+.c1{background:linear-gradient(135deg,#ffecd2,#fcb69f);}
+.c2{background:linear-gradient(135deg,#a1c4fd,#c2e9fb);}
+.c3{background:linear-gradient(135deg,#d4fc79,#96e6a1);}
+.c4{background:linear-gradient(135deg,#fbc2eb,#a6c1ee);}
+.c5{background:linear-gradient(135deg,#fdcbf1,#e6dee9);}
+.c6{background:linear-gradient(135deg,#fddb92,#d1fdff);}
+.c7{background:linear-gradient(135deg,#84fab0,#8fd3f4);}
+.c8{background:linear-gradient(135deg,#cfd9df,#e2ebf0);}
+
+/* QUICK STATS */
+.stats{
+  display:flex;
+  justify-content:space-around;
+  margin:10px 15px;
+  gap:10px;
+}
+
+.stat{
+  flex:1;
+  background:white;
+  padding:12px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 5px 12px rgba(0,0,0,0.06);
+}
+
+.stat h4{
+  font-size:14px;
+  color:#0072ff;
+}
+
+.stat p{
+  font-size:11px;
+  color:gray;
+}
+
+/* BOTTOM NAV */
+.nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:white;
+  display:flex;
+  justify-content:space-around;
+  padding:10px 0;
+  box-shadow:0 -2px 12px rgba(0,0,0,0.1);
+  border-radius:20px 20px 0 0;
+}
+
+.nav div{
+  text-align:center;
+  font-size:11px;
+  color:gray;
+}
+
+.nav div span{
+  display:block;
+  font-size:18px;
+  color:#0072ff;
+}
+
+/* SECTION TITLE */
+.title{
+  margin:10px 15px;
+  font-size:14px;
+  color:#333;
+  font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>🏥 HealthCare V4</h2>
+  <div class="menu">☰</div>
+</div>
+
+<!-- WELCOME -->
+<div class="welcome">
+  <h3>👋 Welcome Divya</h3>
+  <p>Manage your hospital system in one place</p>
+</div>
+
+<!-- QUICK STATS -->
+<div class="stats">
+  <div class="stat">
+    <h4>120+</h4>
+    <p>Patients</p>
+  </div>
+
+  <div class="stat">
+    <h4>8</h4>
+    <p>Camps</p>
+  </div>
+
+  <div class="stat">
+    <h4>24</h4>
+    <p>Reports</p>
+  </div>
+</div>
+
+<!-- SECTION TITLE -->
+<div class="title">⚡ Quick Actions</div>
+
+<!-- GRID -->
+<div class="grid">
+
+  <div class="card c1"><span>🏥</span>Create Camp</div>
+  <div class="card c2"><span>👤</span>Patient</div>
+  <div class="card c3"><span>🩺</span>Checkup</div>
+  <div class="card c4"><span>💊</span>Medicine</div>
+  <div class="card c5"><span>📊</span>Analysis</div>
+  <div class="card c6"><span>📄</span>Report</div>
+  <div class="card c7"><span>📅</span>Follow-up</div>
+  <div class="card c8"><span>⚙️</span>Settings</div>
+
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="nav">
+
+  <div>
+    <span>🏠</span>
+    Home
+  </div>
+
+  <div>
+    <span>👥</span>
+    Users
+  </div>
+
+  <div>
+    <span>➕</span>
+    Add
+  </div>
+
+  <div>
+    <span>📊</span>
+    Stats
+  </div>
+
+  <div>
+    <span>⚙️</span>
+    More
+  </div>
+
+</div>
+
+</body>
+</html>

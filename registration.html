@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <link rel="stylesheet" href="style-v3.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient Registration - HealthCare V4</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f7ff;
+  padding-bottom:80px;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  padding:18px;
+  border-radius:0 0 25px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.header h2{
+  font-size:18px;
+}
+
+/* FORM CONTAINER */
+.container{
+  padding:15px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:18px;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* INPUT */
+.input-group{
+  margin-bottom:12px;
+}
+
+label{
+  font-size:12px;
+  color:gray;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, select{
+  width:100%;
+  padding:12px;
+  border-radius:12px;
+  border:1px solid #ddd;
+  outline:none;
+  font-size:13px;
+  background:white;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:14px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+button:active{
+  transform:scale(0.98);
+}
+
+/* INFO */
+.info{
+  margin:15px;
+  padding:12px;
+  background:linear-gradient(135deg,#fbc2eb,#a6c1ee);
+  border-radius:15px;
+  font-size:12px;
+  color:#222;
+}
+
+/* GRID (for small inputs) */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h2>👤 Patient Registration</h2>
+  <div>←</div>
+</div>
+
+<!-- INFO -->
+<div class="info">
+  🩺 नवीन patient register करा आणि त्याची medical history save करा.
+</div>
+
+<!-- FORM -->
+<div class="container">
+  <div class="card">
+
+    <div class="input-group">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter patient name">
+    </div>
+
+    <div class="grid">
+
+      <div class="input-group">
+        <label>Age</label>
+        <input type="number" placeholder="Age">
+      </div>
+
+      <div class="input-group">
+        <label>Gender</label>
+        <select>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="input-group">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="Enter mobile number">
+    </div>
+
+    <div class="input-group">
+      <label>Address</label>
+      <input type="text" placeholder="Enter address">
+    </div>
+
+    <div class="input-group">
+      <label>Disease / Problem</label>
+      <input type="text" placeholder="Enter health issue">
+    </div>
+
+    <div class="input-group">
+      <label>Additional Notes</label>
+      <input type="text" placeholder="Any special notes">
+    </div>
+
+    <button>Register Patient</button>
+
+  </div>
+</div>
+
+</body>
+</html>
